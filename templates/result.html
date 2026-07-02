@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis Result</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="grid-overlay"></div>
+
+<div class="container">
+
+    <div class="hud-frame">
+
+        <h1>TARGET IDENTIFIED</h1>
+
+        <div class="reticle"></div>
+
+        <div class="result-card">
+
+            <p>
+                <span>OBJECT:</span>
+                {{ prediction }}
+            </p>
+
+            <p>
+                <span>Category:</span>
+                {{ category }}
+            </p>
+            <p>
+                <span>CONFIDENCE:</span>
+                {{ confidence }}%
+            </p>
+
+        </div>
+
+        <a class="back-btn" href="/">
+            NEW SCAN
+        </a>
+
+    </div>
+
+</div>
+
+</body>
+</html>

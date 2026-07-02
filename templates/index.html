@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cyber-Sentinel AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=JetBrains+Mono:wght@400;700&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="grid-overlay"></div>
+
+<div class="container">
+
+    <div class="hud-frame">
+
+        <h1>CYBER-SENTINEL</h1>
+
+        <p class="subtitle">
+            AI Fruits and Vegetable Image Recognition System
+        </p>
+
+        <div class="scan-line"></div>
+
+        <form action="/predict"
+              method="POST"
+              enctype="multipart/form-data"
+              class="inageForm">
+
+            <input type="file"
+                   name="image"
+                   required>
+                   <br><br>
+
+            <button type="submit">
+                ANALYZE TARGET
+            </button>
+
+        </form>
+
+    </div>
+
+</div>
+
+</body>
+</html>
